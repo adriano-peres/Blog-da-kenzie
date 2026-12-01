@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração de um terminal com linhas de código</title>
+  <defs>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#0A2B45"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0000FF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#0000FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0000FF"/>
+      <stop offset="1" stop-color="#00C2FF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06182A"/>
+      <stop offset="1" stop-color="#03101D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#001E32"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="930" cy="150" r="420" fill="url(#glow)"/>
+  <polygon points="780,675 1200,330 1200,675" fill="#0000FF"/>
+  <polygon points="960,675 1200,480 1200,675" fill="#00101E"/>
+  <polyline points="120,270 62,338 120,406" fill="none" stroke="#0000FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="1080,270 1138,338 1080,406" fill="none" stroke="#0000FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="214" y="156" width="772" height="392" rx="26" fill="#000" opacity=".35"/>
+  <rect x="200" y="140" width="772" height="392" rx="26" fill="url(#panel)" stroke="#1D3B55" stroke-width="2"/>
+  <path d="M200 166a26 26 0 0 1 26-26h720a26 26 0 0 1 26 26v40H200z" fill="#082138"/>
+  <circle cx="238" cy="173" r="7" fill="#FF5C5C"/>
+  <circle cx="262" cy="173" r="7" fill="#FFC454"/>
+  <circle cx="286" cy="173" r="7" fill="#4ADE80"/>
+  <rect x="242" y="252" width="250" height="18" rx="9" fill="url(#line)"/>
+  <rect x="242" y="298" width="150" height="14" rx="7" fill="#5E7C99"/>
+  <rect x="242" y="336" width="360" height="14" rx="7" fill="#00C2FF" opacity=".85"/>
+  <rect x="266" y="374" width="210" height="14" rx="7" fill="#5E7C99"/>
+  <rect x="242" y="412" width="120" height="14" rx="7" fill="#4ADE80"/>
+  <rect x="266" y="450" width="300" height="14" rx="7" fill="#5E7C99"/>
+  <rect x="242" y="488" width="90" height="14" rx="7" fill="#FFC454"/>
+  <rect x="348" y="481" width="14" height="28" rx="3" fill="#E8F1FF"/>
+  <circle cx="150" cy="150" r="10" fill="#00C2FF"/>
+  <circle cx="1060" cy="540" r="8" fill="#E8F1FF" opacity=".7"/>
+  <rect x="128" y="520" width="26" height="26" rx="6" fill="#0000FF" opacity=".8"/>
+</svg>

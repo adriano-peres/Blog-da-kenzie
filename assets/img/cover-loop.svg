@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="t">
+  <title id="t">Ilustração de um ciclo de repetição com setas circulares</title>
+  <defs>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#0A2B45"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00C2FF" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#00C2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0000FF"/>
+      <stop offset=".55" stop-color="#3D5AFE"/>
+      <stop offset="1" stop-color="#00C2FF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082138"/>
+      <stop offset="1" stop-color="#03101D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#001E32"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <circle cx="600" cy="337" r="400" fill="url(#glow)"/>
+  <polygon points="760,675 1200,330 1200,675" fill="#0000FF"/>
+  <polygon points="930,675 1200,470 1200,675" fill="#00101E"/>
+  <path d="M435 215 A190 190 0 0 1 762 258" fill="none" stroke="url(#ring)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M771 470 A190 190 0 0 1 438 420" fill="none" stroke="url(#ring)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M742 226 L786 268 L728 284" fill="none" stroke="#00C2FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M452 452 L408 410 L466 394" fill="none" stroke="#0000FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="480" y="257" width="240" height="160" rx="22" fill="url(#card)" stroke="#1D3B55" stroke-width="2"/>
+  <rect x="512" y="296" width="120" height="14" rx="7" fill="#00C2FF"/>
+  <rect x="512" y="332" width="176" height="12" rx="6" fill="#5E7C99"/>
+  <rect x="512" y="364" width="86" height="12" rx="6" fill="#4ADE80"/>
+  <circle cx="600" cy="337" r="232" fill="none" stroke="#0A2B45" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="600" cy="105" r="9" fill="#00C2FF"/>
+  <circle cx="832" cy="337" r="8" fill="#E8F1FF"/>
+  <circle cx="600" cy="569" r="7" fill="#0000FF"/>
+  <circle cx="368" cy="337" r="6" fill="#5E7C99"/>
+  <rect x="150" y="150" width="24" height="24" rx="6" fill="#0000FF" opacity=".8"/>
+  <rect x="1040" y="540" width="26" height="26" rx="6" fill="#E8F1FF" opacity=".75"/>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "name": "blog-da-kenzie",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Blog da Kenzie — redesign responsivo, acessível e com testes automatizados, feito com HTML, CSS e JavaScript puro.",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test": "npm run test:html && playwright test",
+    "test:html": "html-validate index.html",
+    "test:e2e": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "blog",
+    "kenzie",
+    "html",
+    "css",
+    "javascript",
+    "acessibilidade",
+    "playwright"
+  ],
+  "author": "Adriano Peres",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adriano-peres/Blog-da-kenzie.git"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "html-validate": "^11.24.0"
+  }
+}

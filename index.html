@@ -1,124 +1,448 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Principais Matérias do BLog Kenzie</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F4F8FC">
+  <title>Blog da Kenzie — Ideias que compilam carreiras</title>
+  <meta name="description" content="Tutoriais de programação, CSS, carreira e lógica para quem quer transformar curiosidade em profissão. Conteúdo gratuito do blog da Kenzie Academy Brasil.">
+
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Blog da Kenzie">
+  <meta property="og:title" content="Blog da Kenzie — Ideias que compilam carreiras">
+  <meta property="og:description" content="Tutoriais, fundamentos e carreira em tecnologia. Conteúdo gratuito para quem está começando a programar.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Blog da Kenzie: ideias que compilam carreiras.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog da Kenzie — Ideias que compilam carreiras">
+  <meta name="twitter:description" content="Tutoriais, fundamentos e carreira em tecnologia. Conteúdo gratuito para quem está começando a programar.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/og-image.png">
+
+  <script>
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem('kenzie-theme'); } catch (error) { theme = null; }
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) { meta.setAttribute('content', theme === 'dark' ? '#00121F' : '#F4F8FC'); }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog da Kenzie",
+    "description": "Tutoriais de programação, CSS, carreira e lógica para quem quer transformar curiosidade em profissão.",
+    "inLanguage": "pt-BR",
+    "url": "https://github.com/adriano-peres/Blog-da-kenzie",
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Linguagem de programação: o que é e qual linguagem aprender",
+        "author": { "@type": "Person", "name": "Ugo Roveda" },
+        "url": "https://kenzie.com.br/blog/linguagem-de-programacao/",
+        "image": "https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/cover-linguagens.svg"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Cores em hexadecimal CSS: passo a passo para aplicar cores no HTML",
+        "author": { "@type": "Person", "name": "Brunno Kriger" },
+        "url": "https://kenzie.com.br/blog/cores-em-hexadecimal-css/",
+        "image": "https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/cover-css.svg"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Como aprender a programar do zero: passo a passo",
+        "author": { "@type": "Person", "name": "Daniel Kriger" },
+        "url": "https://kenzie.com.br/blog/como-aprender-a-programar-2/",
+        "image": "https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/cover-carreira.svg"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Aplicação de estrutura de repetição while em C, C#, Java e Python",
+        "author": { "@type": "Person", "name": "Ugo Roveda" },
+        "url": "https://kenzie.com.br/blog/estrutura-de-repeticao-while/",
+        "image": "https://raw.githubusercontent.com/adriano-peres/Blog-da-kenzie/main/assets/img/cover-loop.svg"
+      }
+    ]
+  }
+  </script>
 </head>
 
-<nav>
-    <div>
+<body id="top">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-        <img src="https://kenzie.com.br/blog/wp-content/themes/kenzie/src/assets/img/logo.png" alt="Logo Kenzie">
-        <h1>BLOG DA KENZIE</h1>
-        <p><a href="https://kenzie.com.br/quem-somos" target="_blank">Quem somos</a></p>
-        <p><a href="https://kenzie.com.br/curriculo" target="_blank">Formação</a></p>
-        <p><a href="https://kenzie.com.br/pagamento" target="_blank">Pagamento</a></p>
-        <p><a href="https://kenzie.com.br/parceiras" target="_blank">Para empresas</a></p>
-        <p><a href="https://kenzie.com.br/faq" target="_blank">Dúvidas</a></p>
-        <a href="https://kenzie.gupy.io/" target="_blank">Trabalhe conosco</a>
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Blog da Kenzie — página inicial">
+        <img class="brand__logo brand__logo--light" src="assets/img/kenzie-logo.png" alt="" width="222" height="55">
+        <img class="brand__logo brand__logo--dark" src="assets/img/kenzie-logo-dark.png" alt="" width="222" height="55">
+        <span class="brand__tag" aria-hidden="true">blog</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#artigos">Artigos</a></li>
+          <li><a class="nav__link" href="#newsletter">Newsletter</a></li>
+          <li><a class="nav__link" href="https://kenzie.com.br/quem-somos" target="_blank" rel="noopener">Quem somos</a></li>
+          <li><a class="nav__link" href="https://kenzie.com.br/curriculo" target="_blank" rel="noopener">Formação</a></li>
+          <li><a class="nav__link" href="https://kenzie.com.br/parceiras" target="_blank" rel="noopener">Para empresas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Tema escuro" aria-pressed="false" title="Alternar tema" data-theme-toggle>
+          <svg class="theme-toggle__sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="theme-toggle__moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn--primary btn--sm header__cta" href="https://kenzie.com.br/curriculo" target="_blank" rel="noopener">
+          Quero estudar
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8"></path>
+          </svg>
+        </a>
+
+        <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+          <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
     </div>
 
+    <div class="mobile-menu" id="menu" data-menu hidden>
+      <nav aria-label="Navegação móvel">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#artigos">Artigos</a></li>
+          <li><a class="mobile-menu__link" href="#newsletter">Newsletter</a></li>
+          <li><a class="mobile-menu__link" href="https://kenzie.com.br/quem-somos" target="_blank" rel="noopener">Quem somos</a></li>
+          <li><a class="mobile-menu__link" href="https://kenzie.com.br/curriculo" target="_blank" rel="noopener">Formação</a></li>
+          <li><a class="mobile-menu__link" href="https://kenzie.com.br/parceiras" target="_blank" rel="noopener">Para empresas</a></li>
+          <li><a class="mobile-menu__link" href="https://kenzie.com.br/faq" target="_blank" rel="noopener">Dúvidas</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary mobile-menu__cta" href="https://kenzie.com.br/curriculo" target="_blank" rel="noopener">
+        Quero estudar na Kenzie
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17 17 7M9 7h8v8"></path>
+        </svg>
+      </a>
+      <p class="mobile-menu__note">Conteúdo gratuito sobre tecnologia e carreira.</p>
+    </div>
+  </header>
 
-</nav>
+  <div class="menu-backdrop" data-menu-backdrop hidden></div>
 
+  <main id="conteudo" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Blog oficial da Kenzie Academy Brasil</p>
+          <h1 class="hero__title" id="hero-title">Ideias que <span class="text-gradient">compilam</span> carreiras.</h1>
+          <p class="hero__lead">Tutoriais, fundamentos e conversas sobre tecnologia para quem quer transformar curiosidade em profissão.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#artigos">
+              Explorar artigos
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M6 13l6 6 6-6"></path>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#newsletter">Assinar newsletter</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>4</strong><span>artigos</span></li>
+            <li><strong>26</strong><span>min de leitura</span></li>
+            <li><strong>3</strong><span>autores</span></li>
+          </ul>
+        </div>
 
-<body>
-    <div>
-        <section>
-            <article> 
-            <p><h3>1.Linguagem de programação: o que é e qual linguagem aprender</h3></p>
-            <p>
-                <img src="https://kenzie.com.br/blog/wp-content/uploads/2020/10/image-9-96x96.png" alt="autor" width="40">
-                <a><strong>Por Ugo Roveda</strong></a>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__glow"></div>
+          <div class="code-card">
+            <div class="code-card__bar">
+              <span class="code-card__dots"><span></span><span></span><span></span></span>
+              <span class="code-card__file">carreira.js</span>
+            </div>
+            <pre class="code"><code><span class="tok-c">// o próximo passo começa aqui</span>
+<span class="tok-k">const</span> <span class="tok-v">futuro</span> = {
+  <span class="tok-p">base</span>: <span class="tok-s">"lógica"</span>,
+  <span class="tok-p">stack</span>: [<span class="tok-s">"HTML"</span>, <span class="tok-s">"CSS"</span>, <span class="tok-s">"JS"</span>],
+  <span class="tok-p">dedicação</span>: <span class="tok-s">"constante"</span>,
+};
+
+<span class="tok-k">while</span> (<span class="tok-v">você</span>.<span class="tok-f">querAprender</span>()) {
+  <span class="tok-f">evoluir</span>();
+}</code></pre>
+            <div class="code-card__status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              build concluído
+              <span class="code-card__time">42ms</span>
+            </div>
+          </div>
+          <span class="tech-chip tech-chip--html">HTML</span>
+          <span class="tech-chip tech-chip--css">CSS</span>
+          <span class="tech-chip tech-chip--js">JS</span>
+          <span class="tech-chip tech-chip--py">Python</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="artigos" aria-labelledby="artigos-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow eyebrow--plain">Conteúdo gratuito</p>
+          <div class="section-head__row">
+            <h2 id="artigos-title">Últimos artigos</h2>
+            <p class="section-head__desc">Do primeiro “olá, mundo” ao mercado de trabalho — sem atalhos.</p>
+          </div>
+        </header>
+
+        <article class="featured" data-cat="programacao">
+          <div class="featured__media">
+            <img src="assets/img/cover-linguagens.svg" alt="Ilustração de um terminal com linhas de código em azul sobre fundo escuro" width="1200" height="675" fetchpriority="high" decoding="async">
+            <span class="featured__flag">Destaque</span>
+          </div>
+          <div class="featured__body">
+            <div class="card-meta">
+              <span class="chip">Programação</span>
+              <span class="card-meta__sep" aria-hidden="true"></span>
+              <span class="card-meta__text">6 min de leitura</span>
+            </div>
+            <h3 class="featured__title">
+              <a class="card-link" href="https://kenzie.com.br/blog/linguagem-de-programacao/" target="_blank" rel="noopener">Linguagem de programação: o que é e qual linguagem aprender</a>
+            </h3>
+            <p class="featured__excerpt">As linguagens de programação foram criadas para resolver problemas na área da tecnologia. Entenda o que são, como funcionam e qual escolher para começar.</p>
+            <div class="card-foot">
+              <div class="author">
+                <span class="avatar avatar--ur" aria-hidden="true">UR</span>
+                <span class="author__info">
+                  <span class="author__name">Ugo Roveda</span>
+                  <span class="author__role">Autor</span>
+                </span>
+              </div>
+              <span class="read-more" aria-hidden="true">
+                Ler artigo
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14M13 6l6 6-6 6"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <div class="post-grid">
+          <article class="post" data-cat="css">
+            <div class="post__media">
+              <img src="assets/img/cover-css.svg" alt="Ilustração de uma paleta de cinco cores ao lado do símbolo cerquilha" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="post__body">
+              <div class="card-meta">
+                <span class="chip">CSS</span>
+                <span class="card-meta__sep" aria-hidden="true"></span>
+                <span class="card-meta__text">8 min de leitura</span>
+              </div>
+              <h3 class="post__title">
+                <a class="card-link" href="https://kenzie.com.br/blog/cores-em-hexadecimal-css/" target="_blank" rel="noopener">Cores em hexadecimal CSS: passo a passo para aplicar cores no HTML</a>
+              </h3>
+              <p class="post__excerpt">Em uma página web, usamos CSS para personalizar a aplicação. Veja como funcionam as cores hexadecimais e como aplicá-las no seu HTML.</p>
+              <div class="card-foot">
+                <div class="author">
+                  <span class="avatar avatar--bk" aria-hidden="true">BK</span>
+                  <span class="author__info">
+                    <span class="author__name">Brunno Kriger</span>
+                    <span class="author__role">Autor</span>
+                  </span>
+                </div>
+                <span class="read-more" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post" data-cat="carreira">
+            <div class="post__media">
+              <img src="assets/img/cover-carreira.svg" alt="Ilustração de uma escada ascendente com uma seta de crescimento" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="post__body">
+              <div class="card-meta">
+                <span class="chip">Carreira</span>
+                <span class="card-meta__sep" aria-hidden="true"></span>
+                <span class="card-meta__text">5 min de leitura</span>
+              </div>
+              <h3 class="post__title">
+                <a class="card-link" href="https://kenzie.com.br/blog/como-aprender-a-programar-2/" target="_blank" rel="noopener">Como aprender a programar do zero: passo a passo</a>
+              </h3>
+              <p class="post__excerpt">Não sabe por onde começar? A programação é uma das áreas que mais crescem no Brasil. Veja um caminho prático para aprender do zero.</p>
+              <div class="card-foot">
+                <div class="author">
+                  <span class="avatar avatar--dk" aria-hidden="true">DK</span>
+                  <span class="author__info">
+                    <span class="author__name">Daniel Kriger</span>
+                    <span class="author__role">Autor</span>
+                  </span>
+                </div>
+                <span class="read-more" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="post" data-cat="logica">
+            <div class="post__media">
+              <img src="assets/img/cover-loop.svg" alt="Ilustração de um ciclo de repetição com setas circulares" width="1200" height="675" loading="lazy" decoding="async">
+            </div>
+            <div class="post__body">
+              <div class="card-meta">
+                <span class="chip">Lógica</span>
+                <span class="card-meta__sep" aria-hidden="true"></span>
+                <span class="card-meta__text">7 min de leitura</span>
+              </div>
+              <h3 class="post__title">
+                <a class="card-link" href="https://kenzie.com.br/blog/estrutura-de-repeticao-while/" target="_blank" rel="noopener">Estrutura de repetição while em C, C#, Java e Python</a>
+              </h3>
+              <p class="post__excerpt">O while é um recurso para organizar e testar blocos de código. Entenda como aplicá-lo nas principais linguagens com exemplos práticos.</p>
+              <div class="card-foot">
+                <div class="author">
+                  <span class="avatar avatar--ur" aria-hidden="true">UR</span>
+                  <span class="author__info">
+                    <span class="author__name">Ugo Roveda</span>
+                    <span class="author__role">Autor</span>
+                  </span>
+                </div>
+                <span class="read-more" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M13 6l6 6-6 6"></path>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter__panel">
+          <span class="newsletter__deco newsletter__deco--open" aria-hidden="true">{</span>
+          <span class="newsletter__deco newsletter__deco--close" aria-hidden="true">}</span>
+          <div class="newsletter__copy">
+            <p class="eyebrow eyebrow--on-dark"><span class="pulse-dot" aria-hidden="true"></span> Newsletter</p>
+            <h2 id="newsletter-title">O próximo artigo, direto na sua caixa de entrada.</h2>
+            <p>Uma seleção semanal de conteúdo tech. Sem spam, sem enrolação — só o que vale a sua leitura.</p>
+            <p class="newsletter__meta">1 e-mail por semana <span aria-hidden="true">·</span> Cancele quando quiser</p>
+          </div>
+
+          <form class="newsletter__form" novalidate data-newsletter>
+            <label class="field-label" for="email">Seu melhor e-mail</label>
+            <div class="field-row">
+              <input class="field-input" id="email" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="voce@exemplo.com" required aria-describedby="email-hint email-feedback">
+              <button class="btn btn--primary newsletter__submit" type="submit">
+                <span data-submit-label>Quero receber</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+              </button>
+            </div>
+            <p class="field-hint" id="email-hint">Sem spam. Um e-mail por semana, no máximo.</p>
+            <p class="field-feedback" id="email-feedback" role="status" aria-live="polite"></p>
+            <p class="newsletter__note">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+              </svg>
+              Demonstração front-end: nenhum e-mail é enviado.
             </p>
-            <img src="https://becode.com.br/wp-content/uploads/2017/02/As-15-principais-linguagens-de-programa%C3%A7%C3%A3o-no-mundo.png" alt="tipos de linguagem" width="700">
-                       
-            <p><a>As linguagens de programação foram criadas para solucionar qualquer tipo de problema na área tecnológica computacional.</a></p>
-                <p><a>Acompanhando todas as tendências da tecnologia, elas estão</a> <a href="https://kenzie.com.br/blog/linguagem-de-programacao/" target="_blank">[Continuar lendo...]</a></p>
-                
-            </article>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        </section>
-   
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/img/kenzie-logo-dark.png" alt="Kenzie" width="222" height="55">
+          <p>Conteúdo sobre tecnologia, carreira e fundamentos de programação para quem está começando.</p>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footer-blog">
+          <h2 class="footer__title" id="footer-blog">Blog</h2>
+          <ul>
+            <li><a href="#artigos">Artigos</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+            <li><a href="#top">Voltar ao topo</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footer-kenzie">
+          <h2 class="footer__title" id="footer-kenzie">Kenzie</h2>
+          <ul>
+            <li><a href="https://kenzie.com.br/quem-somos" target="_blank" rel="noopener">Quem somos</a></li>
+            <li><a href="https://kenzie.com.br/curriculo" target="_blank" rel="noopener">Formação</a></li>
+            <li><a href="https://kenzie.com.br/pagamento" target="_blank" rel="noopener">Pagamento</a></li>
+            <li><a href="https://kenzie.com.br/faq" target="_blank" rel="noopener">Dúvidas</a></li>
+            <li><a href="https://kenzie.gupy.io/" target="_blank" rel="noopener">Trabalhe conosco</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__title">Projeto</h2>
+          <ul>
+            <li>
+              <a class="footer__github" href="https://github.com/adriano-peres/Blog-da-kenzie" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"></path>
+                </svg>
+                GitHub do projeto
+              </a>
+            </li>
+            <li><span class="footer__badge">HTML · CSS · JS</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Blog da Kenzie. Projeto educacional, sem vínculo oficial com a Kenzie Academy Brasil.</p>
+        <p>Conteúdo original do <a href="https://kenzie.com.br/blog/" target="_blank" rel="noopener">blog da Kenzie</a>.</p>
+      </div>
     </div>
+  </footer>
 
+  <button class="to-top" type="button" aria-label="Voltar ao topo" data-to-top>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6"></path>
+    </svg>
+  </button>
 
-    <div>
-        <section>
-            <article>
-                <p><h3>2.Cores em hexadecimal CSS: passo a passo para aplicar cores no HTML</h3></p>
-                <p>
-                <img src="https://kenzie.com.br/blog/wp-content/uploads/2020/08/Imagem-do-iOS-1-scaled-1-96x96.jpg" alt="autor do artigo" width="40">
-                <a><strong>Brunno Kriger </strong></a>    
-                </p>
-                
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHUStf1sLJLVB-Me__XENPou58rqkqngBy5Q&usqp=CAU" alt="paleta de" width="700">
-                <p><a>Em uma página web, normalmente utilizamos propriedades de documentos em formato CSS (Cascade Style Sheet) para personalizar a aplicação, essas propriedades são das mais diversas</a><a href="https://kenzie.com.br/blog/cores-em-hexadecimal-css/" target="_blank">[Continuar lendo...]</a></p>
-            
-
-            </article>
-
-        </section>
-    </div>
-
-    <div>
-        <section>
-            <article>
-                <p><h3>3.COMO APRENDER A PROGRAMAR DO ZERO: PASSO A PASSO</h3></p>
-                <p>
-                <img width="40" src="https://kenzie.com.br/blog/wp-content/uploads/2020/05/WhatsApp-Image-2020-05-20-at-11.18.49-96x96.jpeg" alt="autor do artigo">
-                <a><strong>Daniel Kriger</strong></a>
-                </p>
-                <img width="700" src="https://assets.telegraphindia.com/telegraph/a4e8f60c-0248-4f81-be32-9e9ffc43b108.jpg" alt="crianca programando">
-                <p><a>Quer entrar em um mercado de trabalho que não para de crescer, mas não sabe por onde começar? Pela programação. A programação é uma das áreas que demandará quase 800 mil profissionais até 2025 <a href="https://kenzie.com.br/blog/como-aprender-a-programar-2/" target="_blank">[continuar lendo...]</a></p>
-
-
-            </article>
-        </section>
-
-
-    </div>
-
-    <div>
-        <section>
-            <article>
-                <p><h3>4.Aplicação de estrutura de repetição while em C, C#, JAVA e Python</h3></p>
-                <p>
-                <img width="40" src="https://kenzie.com.br/blog/wp-content/uploads/2020/10/image-9-96x96.png" alt="autor do artigo">
-                <a><strong>Ugo Roveda</strong></a>            
-                </p>
-                <img src="https://www.devgap.uk/blog/wp-content/uploads/2019/01/Screenshot-2019-01-26-at-15.43.44-min-1200x673.png" alt="códigos em uma tela" width="700">
-                <p><a>A aplicação de estrutura de repetição while em C, C#, JAVA e Python é um recurso para programadores organizarem e realizarem testes em blocos de código. Dessa forma, é possível testar<a href="https://kenzie.com.br/blog/estrutura-de-repeticao-while/" target="_blank">[Continua lendo...]</a></a></p>
-
-            </article>
-
-
-        </section>
-
-    
-    </div>
-
-    <div>
-        <Footer>
-            <form>
-                <p>
-                <h2>Deseja receber nossas notícias em primeira mão</h2>
-                 </p>
-                 <p>
-                    <a>Inserindo seu email na caixa abaixo, você receberá periodicamente notícias sobre o mundo tech.</a>
-                 </p>
-                <label for="email">Insira aqui seu email</label>
-                <p>
-                <input type="email" id="email" placeholder="Insira aqui seu email" name="email valido" required="true">
-                <button type="submit">Enviar</button>
-                </p>
-            </form>
-        </Footer>
-    </div>
-
+  <script src="js/main.js" defer></script>
 </body>
-
-
 </html>
